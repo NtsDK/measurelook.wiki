@@ -1,6 +1,6 @@
 Welcome to the measurelook wiki!
 
-Пример файла:
+File example:
 
 	{
 		"meta": {
@@ -8,7 +8,7 @@ Welcome to the measurelook wiki!
 			"min": 20000,
 			"step": 20000,
 			"repeatNum": 1,
-			"description": "Время сортировки массива в браузере"
+			"description": "Array sorting time in browser."
 		},
 		"constantParams": [
 			{
